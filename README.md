@@ -17,8 +17,8 @@ python3 --version
 ## 1. Скачать проект
 
 ```bash
-git clone <ссылка-на-репозиторий>
-cd s4
+git clone https://github.com/arys/nf-agent-task
+cd nf-agent-task
 ```
 
 Если у тебя нет git — скачай ZIP с GitHub и распакуй, потом зайди в папку проекта.
